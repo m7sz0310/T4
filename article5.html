@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WHO: Contraceptive Use Empowers Women - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a5.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Contraception and Women’s Empowerment</h1>
+      <p>WHO highlights the role of reproductive autonomy in women’s health and social progress.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>WHO: Contraceptive Use Empowers Women’s Health and Agency</h2>
+      <p><strong>Published on:</strong> September 25, 2025 | <strong>Source:</strong> WHO</p>
+
+      <p>
+        The World Health Organization underscores contraceptive access as a cornerstone of women’s empowerment, enabling reproductive autonomy and improving overall health outcomes. By allowing women to control family planning, contraception supports education and career opportunities.
+      </p>
+      <p>
+        Empowering women with reproductive choice enhances their decision-making power within families and societies. This multiplier effect contributes significantly to gender equality, economic independence, and community development.
+      </p>
+      <p>
+        WHO calls for continued investment in reproductive health services, framing contraception as both a health intervention and a human rights imperative. Sustained access is crucial for global gender equality and women’s well-being.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

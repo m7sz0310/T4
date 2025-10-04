@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Threatens Women’s Jobs - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a2.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>UN Report: AI Threatens Women’s Jobs</h1>
+      <p>Digital divide widens as women face higher automation risks.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>UN Report Warns AI Poses Greater Threat to Women’s Jobs</h2>
+      <p><strong>Published:</strong> 2025 | <strong>Source:</strong> Economic Times</p>
+
+      <p>
+        A UN report highlights that artificial intelligence poses a greater risk to women’s employment, with 28% of women’s jobs vulnerable compared to 21% of men’s. Women are overrepresented in clerical and service roles most at risk of automation.
+      </p>
+      <p>
+        The findings warn that without urgent action, existing gender gaps in technology and workforce participation may widen. Women’s limited access to STEM education, digital skills, and tech leadership exacerbates these risks.
+      </p>
+      <p>
+        The UN calls for policies that expand digital education, provide labor protections, and foster women’s participation in emerging industries. Coordinated international action is vital to ensure women equitably benefit from AI-driven economies.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

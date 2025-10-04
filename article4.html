@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Bank Launches New Strategy for Women’s Economic Empowerment - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a4.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>World Bank Strategy for Women’s Economic Empowerment</h1>
+      <p>A bold new initiative to expand women’s access to resources, education, and leadership.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>World Bank Launches New Strategy to Boost Economic Opportunities for Women</h2>
+      <p><strong>Published on:</strong> October 25, 2024 | <strong>Source:</strong> Reuters</p>
+
+      <p>
+        The World Bank has unveiled a gender-focused strategy to expand women’s economic opportunities worldwide. This plan emphasizes increasing access to financing, education, and employment while addressing barriers that restrict women’s entrepreneurship and leadership.
+      </p>
+      <p>
+        Aligned with the United Nations’ Sustainable Development Goals, the initiative aims to close gender gaps in workforce participation and financial inclusion. By addressing systemic inequalities, the strategy seeks to foster inclusive growth while uplifting marginalized women.
+      </p>
+      <p>
+        The World Bank calls for collaboration across sectors, innovative financing mechanisms, and policy reforms that build equitable labor markets. It underscores that women’s empowerment strengthens not just individuals but also communities and economies globally.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+ <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

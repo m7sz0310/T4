@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women in Leadership Conference - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="sub-hero">
+    <div class="sub-hero-overlay">
+      <h1>Pakigduyog: Mindanao Women’s Summit 2025 Philippine Commission on Women (PCW) Event Highlight</h1>
+      <p>April 2, 2025 · Manila, Philippines</p>
+    </div>
+  </section>
+
+  <!-- Event Content -->
+  <section class="event-details">
+    <div class="event-details-container">
+      <img src="e5i.png" alt="Women in Leadership Conference">
+      <div class="event-text">
+        <h2>About the Event</h2>
+        <p>
+          The Philippine Commission on Women (PCW), through its North Mindanao Field Office, held the Pakigduyog: Women’s Summit 2025 in Butuan City as the third and final leg of the National Women’s Summits under the 2025 National Women’s Month Celebration. The summit brought together women leaders, grassroots communities, and advocates to address the multiple, overlapping disadvantages faced by women in Mindanao and across the country.
+        </p>
+
+        <h2>Objectives</h2>
+        <p>
+            Raise awareness on intersectionality—how gender issues intersect with poverty, ethnicity, disability, and geography.<br>Provide a platform for marginalized women’s voices to be heard.<br>Strengthen collaboration among local governments, universities, and civil society for gender equality.
+        </p>
+       
+
+        <h2>Highlights</h2>
+        <p>
+          - One-Stop Service Booths<br>Legal, health, and livelihood services provided for participants.<br>
+          - Women’s Bazaar<br>Featuring products and crafts made by women entrepreneurs.<br>
+          - HerStories<br>Sharing of personal stories from women overcoming barriers in their sectors.<br>
+          - Breakout Sessions<br>Focused discussions on policy gaps, access to services, and empowerment programs.
+          - Equality Pledge<br>Collective commitment from participants to advance women’s rights.
+        </p>
+
+        <h2>Key Message</h2>
+        <p>
+          The summit emphasized that gender equality cannot be achieved through one-size-fits-all solutions. To build a just and inclusive society, policies and programs must consider the unique challenges faced by women across different identities and circumstances.
+        </p>
+      </div>
+    </div>
+    <div class="back-link">
+        <a href="events.html">← Back to Events</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS for hamburger menu -->
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

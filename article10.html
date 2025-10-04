@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMF: Empowering Women Boosts Economic Growth - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a10.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Women and Economic Growth</h1>
+      <p>IMF research shows gender equality drives global prosperity.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>IMF: Empowering Women Boosts Economic Growth</h2>
+      <p><strong>Published on:</strong> January 10, 2024 | <strong>Source:</strong> International Monetary Fund (IMF)</p>
+
+      <p>
+        The IMF highlights that empowering women in the labor market can significantly accelerate global economic growth. Countries with higher female workforce participation experience stronger and more resilient economies.
+      </p>
+      <p>
+        Policy recommendations include eliminating legal restrictions on women’s employment, increasing childcare support, and promoting access to credit for women entrepreneurs.
+      </p>
+      <p>
+        According to IMF projections, closing gender gaps in labor participation could add trillions of dollars to the global GDP by 2030.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

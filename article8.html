@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ILO: Gender Wage Gap Persists Globally - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a8.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Gender Wage Gap: A Global Challenge</h1>
+      <p>ILO warns that progress on equal pay remains slow worldwide.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>ILO: Gender Wage Gap Persists Globally</h2>
+      <p><strong>Published on:</strong> May 12, 2024 | <strong>Source:</strong> International Labour Organization (ILO)</p>
+
+      <p>
+        The International Labour Organization reports that despite decades of advocacy, women continue to earn on average 20% less than men globally. Structural inequalities, occupational segregation, and unpaid care work remain key contributors to this gap.
+      </p>
+      <p>
+        The ILO emphasizes the urgency of enforcing equal pay laws, promoting transparency in wage reporting, and addressing discriminatory practices in hiring and promotions. It also calls for better support systems to recognize and redistribute unpaid care work.
+      </p>
+      <p>
+        Without stronger global action, the ILO warns that closing the wage gap could take over 200 years, delaying economic justice for generations of women.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+  </script>
+</body>
+</html>

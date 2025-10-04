@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADB: Gender Equality Key to Asia-Pacific Growth - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a11.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Gender Equality in Asia-Pacific</h1>
+      <p>ADB underscores the role of women in driving sustainable development.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>ADB: Gender Equality is Key to Sustainable Asia-Pacific Growth</h2>
+      <p><strong>Published on:</strong> June 18, 2024 | <strong>Source:</strong> Asian Development Bank (ADB)</p>
+
+      <p>
+        The Asian Development Bank emphasizes that gender equality is central to achieving sustainable and inclusive growth in the Asia-Pacific region. Women’s participation in leadership, technology, and green industries is highlighted as essential for resilience and innovation.
+      </p>
+      <p>
+        ADB advocates for stronger legal protections, increased investment in women-owned businesses, and gender-responsive climate policies to address vulnerabilities heightened by climate change.
+      </p>
+      <p>
+        According to ADB, societies that prioritize gender equality are better equipped to achieve long-term development and reduce poverty.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stories - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="stories.html" class="active">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero">
+    <div class="sub-hero-overlay">
+      <h1>Inspiring Stories</h1>
+      <p>Real voices. Real journeys. Real empowerment.</p>
+    </div>
+  </section>
+
+  <section class="stories-page">
+    <h2>Voices That Inspire</h2>
+    <div class="stories-list">
+
+      <!-- === Story 1 === -->
+      <div class="story-item">
+        <div class="story-header">
+          <img src="s1.jpg" alt="Maria Lopez" class="story-pfp" />
+          <h3>Ana Costa</h3>
+        </div>
+        <p>
+          Before joining the program, I felt hopeless. I was unemployed, dealing with depression, and didn’t believe I had a future. When I started attending the workshops, everything slowly changed. I learned skills I never thought I could, like baking and sewing, and I began to feel proud of myself again.
+          The support groups helped me heal emotionally. For the first time in years, I was surrounded by women who understood my struggles and encouraged me to keep going.
+          Today, I am running a small baking business from my home. I can provide for my children, and I wake up every morning with a sense of purpose. I feel confident now that I can make my own money to support my family. I am a new person. 
+        </p>
+
+        <div class="story-actions">
+          <button class="action-btn like-btn" onclick="toggleLike(this)">👍 Like</button>
+          <a href="#" class="action-btn comment-btn" onclick="toggleComments(this)">💬 Comments</a>
+          <a href="https://www.readytoempower.org/testimonials.html" class="action-btn share-btn">🔗 Source</a>
+        </div>
+
+        <div class="reactions hidden">
+          <span onclick="react(this)">👍</span>
+          <span onclick="react(this)">❤️</span>
+          <span onclick="react(this)">😂</span>
+          <span onclick="react(this)">😮</span>
+          <span onclick="react(this)">😢</span>
+          <span onclick="react(this)">😡</span>
+        </div>
+
+        <div class="comments-section hidden">
+          <div class="comment"><strong>Maria:</strong> So inspiring Ana! 💕</div>
+          <div class="comment-input">
+            <input type="text" placeholder="Write a comment..." />
+            <button onclick="postComment(this)">Post</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- === Story 2 === -->
+      <div class="story-item">
+        <div class="story-header">
+          <img src="s2.jpg" alt="Aisha Khan" class="story-pfp" />
+          <h3>Angel Maria</h3>
+        </div>
+        <p>
+          I’m a teenager from back in school looking for a simple, peaceful life. My early years were marked by terror and horrific experiences. My cousins started molesting me when I was three years old, and it went on for ten years. When I was ten years old, I recognized it wasn’t just a game, even if I had previously thought it was some sort of game. When I began to refuse their requests to sleep with them, they began to blackmail me. I began to isolate myself from my friends and family because I was so terrified.
+          Despite being aware of it, my brother remained silent. I later became thirteen and stood up to them; at that moment, I didn’t give a damn what people thought of me. And afterwards, I stood so firm that they were afraid to reveal what they had done. I used to believe that I was weak, but overcoming my fear and standing up to injustice let me realize that I’m stronger than I realized. I eventually learned to love who I am as an independent woman. I’m pleased with myself, too. I’m asking all women to put aside their concerns about society and take up the fight for their rights. Since it’s all they know how to do, don’t worry about what other people think. And never believe you’re in fault.
+        </p>
+
+        <div class="story-actions">
+          <button class="action-btn like-btn" onclick="toggleLike(this)">👍 Like</button>
+          <a href="#" class="action-btn comment-btn" onclick="toggleComments(this)">💬 Comments</a>
+          <a href="https://sayitforward.org/stand-for-yourself-and-fight/" class="action-btn share-btn">🔗 Source</a>
+        </div>
+
+        <div class="reactions hidden">
+          <span onclick="react(this)">👍</span>
+          <span onclick="react(this)">❤️</span>
+          <span onclick="react(this)">😂</span>
+          <span onclick="react(this)">😮</span>
+          <span onclick="react(this)">😢</span>
+          <span onclick="react(this)">😡</span>
+        </div>
+
+        <div class="comments-section hidden">
+          <div class="comment"><strong>Lina:</strong> You are so brave 💪</div>
+          <div class="comment-input">
+            <input type="text" placeholder="Write a comment..." />
+            <button onclick="postComment(this)">Post</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- === Story 3 === -->
+      <div class="story-item">
+        <div class="story-header">
+          <img src="s3.jpg" alt="Sophia Williams" class="story-pfp" />
+          <h3>Lila M</h3>
+        </div>
+        <p>
+          My experience in this organization has exceeded any expectations I had prior to being accepted into it. I have truly felt empowered and supported from the very beginning. The women who lead this organization are so genuinely and selflessly invested into each and every one of our futures as well as our personal growth and it is very appreciated. Everybody deserves to experience the greatness that is within this organization. My mentor is Samara Brown and we are literally a match made from (Thrive) Heaven. She is phenomenal beyond any words that I could think to say, and I could never express my gratitude enough. I’m getting emotional while typing this because she is truly a blessing. 
+          We are so similar which has helped me to feel validated and seen especially when I’m struggling to figure life out, but she pours into me constantly. She has provided me with the resources I need to prepare me for my next steps, encourages me when I feel incapable of success or like I’m “too much” and made me aware of things I was never aware of as a first generation college student, among other things. I am extremely grateful for her and this organization for placing us together. This program has definitely lived up to its name because I have grown to feel empowered and like I am capable of anything because of the tools and resources it’s equipped me with. I went from failing college to being on the Dean’s List and holding a leadership position, something I haven’t done since high school. I am more confident in my thoughts and feelings as well as my future and my success because of this program and I am so grateful to be apart.
+        </p>
+
+        <div class="story-actions">
+          <button class="action-btn like-btn" onclick="toggleLike(this)">👍 Like</button>
+          <a href="#" class="action-btn comment-btn" onclick="toggleComments(this)">💬 Comments</a>
+          <a href="https://www.thrivewomensempowerment.com/testimonials" class="action-btn share-btn">🔗 Source</a>
+        </div>
+
+        <div class="reactions hidden">
+          <span onclick="react(this)">👍</span>
+          <span onclick="react(this)">❤️</span>
+          <span onclick="react(this)">😂</span>
+          <span onclick="react(this)">😮</span>
+          <span onclick="react(this)">😢</span>
+          <span onclick="react(this)">😡</span>
+        </div>
+
+        <div class="comments-section hidden">
+          <div class="comment"><strong>Sara:</strong> Beautiful words 💖<br><strong>Mark></strong>So sad</div>
+          <div class="comment-input">
+            <input type="text" placeholder="Write a comment..." />
+            <button onclick="postComment(this)">Post</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="share-story-cta">
+      <h3>Ready to Inspire?</h3>
+      <p>We'd love to hear your journey of empowerment. Share your story with the community today!</p>
+      <a href="https://www.thrivewomensempowerment.com/home" class="cta-btn share-story-btn">Tell Your Story</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Navbar toggle
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+    menuToggle.addEventListener("click", () => {
+      navbar.classList.toggle("active");
+      menuToggle.classList.toggle("open");
+    });
+
+    // Like button (opens reactions)
+    function toggleLike(btn) {
+      btn.parentElement.nextElementSibling.classList.toggle("hidden");
+    }
+
+    // React: change button to emoji
+    function react(el) {
+      const reaction = el.innerText;
+      const likeBtn = el.closest(".story-item").querySelector(".like-btn");
+
+      if (likeBtn.dataset.reaction === reaction) {
+        likeBtn.innerHTML = "👍 Like";
+        likeBtn.dataset.reaction = "";
+      } else {
+        likeBtn.innerHTML = reaction + " Reacted";
+        likeBtn.dataset.reaction = reaction;
+      }
+    }
+
+    // Toggle comments
+    function toggleComments(btn) {
+      const comments = btn.parentElement.nextElementSibling.nextElementSibling;
+      comments.classList.toggle("hidden");
+    }
+
+    // Post comment
+    function postComment(btn) {
+      const input = btn.previousElementSibling;
+      if (input.value.trim() !== "") {
+        const commentBox = btn.closest(".comments-section");
+        const newComment = document.createElement("div");
+        newComment.className = "comment";
+        newComment.innerHTML = "<strong>You:</strong> " + input.value;
+        commentBox.insertBefore(newComment, commentBox.querySelector(".comment-input"));
+        input.value = "";
+      }
+    }
+  </script>
+</body>
+</html>

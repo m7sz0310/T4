@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EmpowerHer: Building Confidence Workshop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="sub-hero">
+    <div class="sub-hero-overlay">
+      <h1>EmpowerHer: Building Confidence Workshop</h1>
+      <p>October 15, 2025 · Manila, Philippines</p>
+    </div>
+  </section>
+
+  <!-- Event Content -->
+  <section class="event-details">
+    <div class="event-details-container">
+      <img src="e2i.jpg" alt="EmpowerHer: Building Confidence Workshop" />
+      <div class="event-text">
+        <h2>About the Event</h2>
+        <p>
+          This interactive workshop is designed to help women develop self-confidence and leadership skills through practical exercises, motivational talks, and peer support. Participants will learn how to overcome self-doubt, communicate assertively, and harness their inner strengths to excel personally and professionally.
+        </p>
+
+        <h2>Agenda</h2>
+        <ul>
+          <li><strong>9:00 AM</strong> – Welcome and Introduction</li>
+          <li><strong>9:30 AM</strong> – Keynote: The Power of Self-Confidence</li>
+          <li><strong>10:30 AM</strong> – Interactive Activities: Overcoming Self-Doubt</li>
+          <li><strong>12:00 PM</strong> – Lunch Break</li>
+          <li><strong>1:00 PM</strong> – Workshop: Assertive Communication Skills</li>
+          <li><strong>2:30 PM</strong> – Group Discussions and Peer Feedback</li>
+          <li><strong>3:30 PM</strong> – Closing Remarks and Action Plans</li>
+        </ul>
+
+        <h2>Why Attend?</h2>
+        <ul>
+          <li>Boost your self-confidence and leadership presence</li>
+          <li>Gain practical tools to communicate assertively</li>
+          <li>Connect with supportive peers and mentors</li>
+          <li>Leave with a personalized plan to sustain confidence growth</li>
+        </ul>
+
+
+        <h2>Registration</h2>
+        <p>
+          Register through the event website or by contacting the organizers directly. Spaces are limited, so early registration is advised.
+        </p>
+      </div>
+    </div>
+    <div class="back-link">
+      <a href="events.html">← Back to Events</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+ <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+    </body>
+</html>

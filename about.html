@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="sub-hero">
+    <div class="sub-hero-overlay">
+      <h1>About EmpowerHer</h1>
+      <p>Our Purpose, Scope & Vision</p>
+    </div>
+  </section>
+
+  <!-- About Content -->
+  <section class="about">
+    <h2>✨ Empowering Women, Transforming Futures ✨</h2>
+    <p>
+      Step into a world resonating with the strength and resilience of women, where their narratives spark inspiration, 
+      and their aspirations soar. Our website campaign is a heartfelt dedication to the extraordinary power within each woman, 
+      a digital sanctuary designed to uplift and empower. 
+    </p>
+
+    <h2>Who We Are</h2>
+    <p>
+      EmpowerHer is a digital campaign and community platform dedicated to advancing women’s empowerment. 
+      Our webpage serves as a hub of knowledge, stories, and opportunities where women from different backgrounds 
+      can connect, learn, and inspire one another.
+    </p>
+
+    <h2>Our Purpose</h2>
+    <p>
+      The purpose of EmpowerHer is to highlight the voices, achievements, and struggles of women across the globe. 
+      By sharing inspiring stories, insightful articles, and useful resources, we aim to break barriers and foster 
+      equality in leadership, education, business, and beyond.
+    </p>
+
+    <h2>Scope of Our Work</h2>
+    <ul>
+      <li>🌟 <strong>Articles:</strong> Thought-provoking write-ups on women’s issues, leadership, and development.</li>
+      <li>🌟 <strong>Stories:</strong> Real testimonials and experiences from women who are creating change.</li>
+      <li>🌟 <strong>Resources:</strong> Access to useful links, support groups, and learning materials.</li>
+      <li>🌟 <strong>Events:</strong> Updates on workshops, conferences, and summits on women empowerment.</li>
+    </ul>
+
+    <div class="qr-box">
+      <img src="qr.jpg" alt="QR Code">
+      <p>📲 Scan for sources</p>
+    </div>
+
+    <div class="members">
+      <h2>Group 2 — Team Members</h2>
+      <ul>
+        <li>Leader — Noeme Salvador</li>
+        <li>Secretary — Lyka Clanza</li>
+        <li>Member 3 — Blezyl Lloren</li>
+        <li>Member 4 — Julian Matt Lomongo</li>
+        <li>Member 5 — Blessed Aira Villahermosa</li>
+        <li>Member 6 — Princess Nicole Item</li>
+        <li>Member 7 — Christian Angelo Dap-og</li>
+        <li>Member 8 — Kherr Levi Vesitacion</li>
+        <li>Member 9 — Jammie Impas</li>
+        <li>Member 10 — James Delos Reyes</li>
+        <li>Member 11 — Kenneth Arnoco</li>
+        <li>Member 12 — John Saraos</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS for Navbar -->
+   <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

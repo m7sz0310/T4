@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Women’s Health and Wellness Summit 2025</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="sub-hero">
+    <div class="sub-hero-overlay">
+      <h1>Women’s Health and Wellness Summit 2025</h1>
+      <p>October 15, 2025 · Manila, Philippines</p>
+    </div>
+  </section>
+
+  <!-- Event Content -->
+  <section class="event-details">
+    <div class="event-details-container">
+      <img src="e3i.jpg" alt="Women’s Health and Wellness Summit 2025" />
+      <div class="event-text">
+        <h2>About the Event</h2>
+        <p>
+          This summit brings together health experts, wellness coaches, and advocates to discuss holistic approaches to women's health. Topics span physical, mental, and emotional well-being, emphasizing prevention and empowerment through lifestyle choices and innovative healthcare solutions.
+        </p>
+
+
+        <h2>Agenda</h2>
+        <ul>
+          <li><strong>9:00 AM</strong> – Opening Remarks and Wellness Keynote of Dr. Fahlada</li>
+          <li><strong>10:00 AM</strong> – Panel Discussion: Mental Health Awareness for Women</li>
+          <li><strong>11:30 AM</strong> – Interactive Session: Nutrition and Fitness for Every Age</li>
+          <li><strong>1:00 PM</strong> – Workshop: Stress Management and Mindfulness Techniques</li>
+          <li><strong>3:00 PM</strong> – Closing Remarks and Wellness Networking</li>
+        </ul>
+
+
+        <h2>Why Attend?</h2>
+        <ul>
+          <li>Learn evidence-based health and wellness practices</li>
+          <li>Connect with healthcare professionals and wellness advocates</li>
+          <li>Empower yourself with tools for balanced living</li>
+          <li>Network with like-minded women committed to well-being</li>
+        </ul>
+
+
+        <h2>Registration</h2>
+        <p>
+          Register online via the official summit website or by contacting the event coordinator. Early registration is encouraged due to limited seating.
+        </p>
+      </div>
+    </div>
+    <div class="back-link">
+      <a href="events.html">← Back to Events</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS for hamburger menu -->
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

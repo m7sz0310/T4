@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Groups - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html" class="active">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="sub-hero">
+    <div class="sub-hero-overlay">
+      <h1>Support Groups</h1>
+      <p>International • Philippines • Bukidnon</p>
+    </div>
+  </section>
+
+    <!-- Groups Section -->
+  <section class="support-groups">
+    <h2>🌍 International Women Empowerment Support Groups</h2>
+    <ul>
+      <li>
+        <a href="https://www.icrw.org" target="_blank"><strong>International Center for Research on Women (ICRW)</strong></a><br>
+         — Conducts global research and advocacy to advance gender equality and women’s rights.
+      </li>
+      <li>
+        <a href="https://www.womenwin.org" target="_blank"><strong>Women Win</strong></a> <br>
+        — Supports girls and women worldwide through sports, leadership, and life skills programs.
+      </li>
+      <li>
+        <a href="https://www.womenforwomen.org" target="_blank"><strong>Women for Women International</strong></a><br>
+         — Provides support, training, and resources to women survivors of war and conflict.
+      </li>
+      <li>
+        <a href="https://www.globalfundforwomen.org" target="_blank"><strong>Global Fund for Women</strong></a> <br>
+        — Funds grassroots women’s organizations fighting for gender justice and human rights.
+      </li>
+      <li>
+        <a href="https://en.wikipedia.org/wiki/International_Alliance_of_Women" target="_blank"><strong>International Alliance of Women</strong></a><br>
+         — A worldwide network of organizations promoting women’s political, social, and economic rights.
+      </li>
+    </ul>
+
+    <h2>National (Philippines) Women Empowerment Support Groups</h2>
+    <ul>
+      <li>
+        <a href="https://pcw.gov.ph" target="_blank"><strong>Philippine Commission on Women (PCW)</strong></a> <br>
+         — The lead government agency promoting gender equality and integrating women’s rights into national development.
+      </li>
+      <li>
+        <a href="https://pkkk.org" target="_blank"><strong>Pambansang Koalisyon ng Kababaihan sa Kanayunan (PKKK)</strong></a><br>
+         — A coalition of rural women’s groups advocating for land rights, sustainable farming, and women’s leadership.
+      </li>
+      <li>
+        <a href="https://pageone.ph/empowering-filipinas-a-guide-to-womens-organizations-in-the-philippines/" target="_blank"><strong>Gabriela Women’s Party</strong></a>><br>
+         — A political and advocacy group championing women’s rights, social justice, and gender equality in the Philippines.
+      </li>
+      <li>
+        <a href="https://philwen.org" target="_blank"><strong>Philippine Women’s Economic Network (PhilWEN)</strong></a> <br>
+        — Promotes women’s economic empowerment through entrepreneurship, leadership training, and corporate inclusion.
+      </li>
+    </ul>
+
+    <h2>🌱 Women Empowerment Groups in Bukidnon</h2>
+    <ul>
+      <li>
+        <a href="https://ati2.da.gov.ph/ati-10/content/article/vic-thor-palarca/ati-normin-extends-helping-hand-women-empowerment" target="_blank"><strong>ATI Northern Mindanao</strong></a><br>
+         — Provides agricultural training and support programs for rural women in Bukidnon to enhance livelihoods and leadership.
+      </li>
+      <li>
+        <a href="https://www.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/technology-transfer-initiative-empowered-womens-group-in-bukidnon" target="_blank"><strong>PCAARRD Bukidnon Initiative</strong></a><br>
+         — Empowers women’s groups in Bukidnon through science-based technology transfer and community development projects.
+      </li>
+    </ul>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS for Navbar -->
+    <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+ 
+</body>
+</html>

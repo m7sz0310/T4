@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philippines: Gender Equality & Women’s Empowerment Plan - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a6.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Philippines Gender Equality Plan 2019–2025</h1>
+      <p>A national framework to promote women’s empowerment in post-pandemic recovery.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>Updated Gender Equality and Women’s Empowerment Plan 2019–2025 (Philippines)</h2>
+      <p><strong>Published on:</strong> 2022 | <strong>Source:</strong> Philippine Commission on Women</p>
+
+      <p>
+        The Philippine Commission on Women released an updated plan to mainstream gender equality across government, emphasizing economic empowerment in post-pandemic recovery. The framework includes initiatives to expand women’s participation in ICT and protect labor rights.
+      </p>
+      <p>
+        Special focus is placed on marginalized women, including indigenous peoples and overseas Filipino workers. The plan also highlights the need to reduce unpaid care work by enhancing social infrastructure and support systems.
+      </p>
+      <p>
+        With data-driven monitoring and gender-responsive policies, the Philippines aims to achieve measurable progress in women’s political, economic, and social empowerment, aligned with global commitments.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

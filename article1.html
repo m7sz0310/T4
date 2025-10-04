@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaders Lament Slow Progress on Women’s Rights - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="sub-hero article-hero" style="background-image: url('a1.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Leaders Lament Slow Progress on Women’s Rights</h1>
+      <p>Global leaders highlight backlash against gender equality despite decades of advocacy.</p>
+    </div>
+  </section>
+
+  <!-- Article Content -->
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>Leaders Lament Slow Progress on Women’s Rights</h2>
+      <p><strong>Published on:</strong> September 22, 2025 | <strong>Source:</strong> Reuters</p>
+      
+      <p>
+        World leaders and UN Secretary-General António Guterres expressed concern over the slow progress made towards advancing women’s rights globally, despite decades since the landmark Beijing Declaration. They warned of persistent misogyny and resistance threatening hard-earned gains across social, legislative, and economic domains.
+      </p>
+      <p>
+        Leaders pointed to enduring issues such as gender-based violence, discrimination, and women’s underrepresentation in leadership roles. They stressed that these inequalities continue to undermine women’s dignity, security, and opportunities for progress.
+      </p>
+      <p>
+        Calls for action included renewed international cooperation, stricter legislative enforcement, and stronger grassroots activism. Leaders emphasized that empowering women remains integral to societal resilience, economic growth, and the advancement of social justice.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

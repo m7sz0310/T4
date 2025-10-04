@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Africa: Women at Risk of AI Job Losses - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a3.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Africa: Women at Risk of AI Job Losses</h1>
+      <p>AI threatens outsourcing work where women are most vulnerable.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>More Women than Men in Africa May Lose Outsourcing Tasks to AI</h2>
+      <p><strong>Published:</strong> 2025 (reported) | <strong>Source:</strong> AP News</p>
+
+      <p>
+        In Africa, women disproportionately occupy outsourced service roles highly susceptible to automation. As AI technology advances, repetitive and low-skill jobs face rapid replacement, leaving women more exposed to economic disruption.
+      </p>
+      <p>
+        This displacement poses a major threat to women’s employment security and financial independence, especially in countries with limited safety nets and fewer alternative job opportunities. Without intervention, women may face deepening economic marginalization.
+      </p>
+      <p>
+        Policymakers are urged to prioritize gender-responsive solutions including reskilling programs, labor protections, and diversified job opportunities. Supporting women’s transitions into sustainable sectors is critical to countering unequal impacts of AI-driven disruption.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

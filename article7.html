@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UN Women: Investing in Women is Investing in the World - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a7.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Investing in Women is Investing in the World</h1>
+      <p>UN Women urges global leaders to prioritize women in development agendas.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>UN Women: Investing in Women is Investing in the World</h2>
+      <p><strong>Published on:</strong> March 7, 2024 | <strong>Source:</strong> UN Women</p>
+
+      <p>
+        UN Women has reiterated that closing the gender gap in employment and leadership is not just a moral imperative, but also a strategic economic investment. Evidence shows that gender equality fuels innovation, productivity, and sustainable development.
+      </p>
+      <p>
+        Global leaders are called to ensure gender-responsive budgeting, financing for women-owned enterprises, and stronger protections against gender-based violence. The organization highlights that every dollar invested in women yields significant returns for entire communities.
+      </p>
+      <p>
+        The report concludes that prioritizing women in decision-making and economic systems is essential to achieving the UN’s Sustainable Development Goals by 2030.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

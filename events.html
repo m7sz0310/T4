@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="sub-hero">
+    <div class="sub-hero-overlay">
+      <h1>Our Events</h1>
+      <p>Workshops, Conferences, and Campaigns</p>
+    </div>
+  </section>
+
+  <!-- Events Section -->
+  <section class="events-page">
+    <h2>Upcoming Events</h2>
+    <div class="events-grid">
+
+      <!-- Event 1 -->
+      <div class="event-card">
+        <img src="e1.jpg" alt="Event 1">
+        <div class="event-content">
+          <span class="event-date">October 15, 2025</span>
+          <h3>Women in Leadership Conference</h3>
+          <p>
+            A gathering of leaders and innovators sharing stories and strategies 
+            to inspire the next generation of women leaders.
+          </p>
+          <a href="event1.html" class="event-btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Event 2 -->
+      <div class="event-card">
+        <img src="e2.jpg" alt="Event 2">
+        <div class="event-content">
+          <span class="event-date">November 5, 2025</span>
+          <h3>EmpowerHer Workshop: Building Confidence</h3>
+          <p>
+            A hands-on workshop that helps women strengthen their confidence 
+            and communication skills.
+          </p>
+          <a href="events2.html" class="event-btn">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Event 3 -->
+      <div class="event-card">
+        <img src="e3.jpg" alt="Event 3">
+        <div class="event-content">
+          <span class="event-date">December 2, 2025</span>
+          <h3>Health & Wellness Summit</h3>
+          <p>
+            Experts discuss the importance of physical and mental health 
+            in empowering women worldwide.
+          </p>
+          <a href="events3.html" class="event-btn">Learn More</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Past Events -->
+  <section class="events-page past-events">
+    <h2>Past Featured Events</h2>
+    <div class="events-grid">
+
+      <!-- Past Event 1 -->
+      <div class="event-card">
+        <img src="e4.png"#HeroAngNanayKo">
+        <div class="event-content">
+          <span class="event-date">May 4, 2015</span>
+          <h3>#HeroAngNanayKo</h3>
+          <p>
+            The Philippine Commission on Women (PCW) celebrated Mother’s Day 2015 
+            with the campaign <b>#HeroAngNanayKo</b>, honoring the everyday heroism 
+            of Filipino mothers and their vital role in shaping families and communities.
+          </p>
+          <a href="event4.html" class="event-btn">
+            View Highlights
+          </a>
+        </div>
+      </div>
+
+      <!-- Past Event 2 -->
+      <div class="event-card">
+        <img src="e5.png" alt="Pakigduyog Summit">
+        <div class="event-content">
+          <span class="event-date">April 2, 2025</span>
+          <h3>Pakigduyog: Mindanao Women’s Summit</h3>
+          <p>
+            The Philippine Commission on Women (PCW) held the 
+            <b>Pakigduyog: Women’s Summit 2025</b> in Butuan City, bringing 
+            together women leaders, grassroots communities, and advocates to 
+            address the overlapping disadvantages faced by women in Mindanao.
+          </p>
+          <a href="events5.html"  class="event-btn">
+            View Highlights
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+ <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

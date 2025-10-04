@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women in Leadership Conference - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="sub-hero">
+    <div class="sub-hero-overlay">
+      <h1>#HeroAngNanayKo – Mother’s Day 2015 Philippine Commission on Women (PCW) Event Highlight</h1>
+      <p>May 4, 2015 · Manila, Philippines</p>
+    </div>
+  </section>
+
+  <!-- Event Content -->
+  <section class="event-details">
+    <div class="event-details-container">
+      <img src="e4i.png" alt="Women in Leadership Conference">
+      <div class="event-text">
+        <h2>About the Event</h2>
+        <p>
+            The Philippine Commission on Women (PCW) celebrated Mother’s Day 2015 with the campaign #HeroAngNanayKo, honoring the everyday heroism of Filipino mothers. The event highlighted their sacrifices, strength, and vital role in shaping families and communities.
+        </p>
+
+        <h2>Objectives</h2>
+        <p>
+            Pay tribute to Filipino mothers as role models of resilience and love. <br> Promote gender equality by recognizing women’s contributions in both the home and society.<br>Encourage families and communities to value the often unseen labor of mothers.
+        </p>
+
+        <h2>Highlights</h2>
+        <p>
+          - Story Sharing <br> Participants shared inspiring stories about their mothers using the hashtag #HeroAngNanayKo on social media.<br>
+          - Recognition of Mothers<br> The campaign showcased the strength and perseverance of mothers through featured posts and stories.<br>
+          - Advocacy for Equality<br> PCW used the event to emphasize the importance of supporting women not only as caregivers but also as leaders and change-makers.<br>
+        </p>
+
+        <h2>Key Message</h2>
+        <p>
+            The campaign reminded everyone that mothers are not just caregivers at home—they are heroes in everyday life, deserving of recognition, respect, and support.
+        </p>
+      </div>
+    </div>
+     <div class="back-link">
+        <a href="events.html">← Back to Events</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+ <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>

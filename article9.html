@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNESCO: Education Key to Women’s Empowerment - EmpowerHer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦ EmpowerHer</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="groups.html">Groups</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sub-hero article-hero" style="background-image: url('a9.jpg');">
+    <div class="sub-hero-overlay">
+      <h1>Education: A Path to Equality</h1>
+      <p>UNESCO stresses that education unlocks opportunities for women and girls worldwide.</p>
+    </div>
+  </section>
+
+  <section class="article-content-section">
+    <div class="article-container">
+      <h2>UNESCO: Education is Key to Women’s Empowerment</h2>
+      <p><strong>Published on:</strong> November 15, 2023 | <strong>Source:</strong> UNESCO</p>
+
+      <p>
+        UNESCO highlights education as the most powerful driver of gender equality. Studies show that educated women are more likely to secure employment, delay early marriage, and participate in civic and political life.
+      </p>
+      <p>
+        Despite progress, millions of girls worldwide remain out of school due to poverty, conflict, and gender-based discrimination. UNESCO urges governments to prioritize investments in inclusive and equitable education systems.
+      </p>
+      <p>
+        Bridging the education gap is essential not only for women’s empowerment but also for fostering resilient economies and peaceful societies.
+      </p>
+
+      <div class="back-link">
+        <a href="articles.html">← Back to Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="small">© 2025 EmpowerHer | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    // Toggle open/close when clicking ☰
+   menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+    menuToggle.classList.toggle("open");
+    });
+
+    // Close menu when clicking a nav link (mobile only)
+    const navLinks = navbar.querySelectorAll("a");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        navbar.classList.remove("active");
+        menuToggle.classList.remove("open");
+      }
+    });
+    });
+  </script>
+</body>
+</html>
